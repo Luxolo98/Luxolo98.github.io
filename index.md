@@ -71,10 +71,13 @@ I work quietly and carefully, and through projects like PC Revival I have learne
 
 ## Mock Interview {#interview}
 
-<video controls preload="metadata" style="width:100%;max-width:800px;border-radius:10px;border:1px solid #00e5ff">
-  <source src="videos/mock-interview.mp4" type="video/mp4">
-  Your browser could not play the video. <a href="videos/mock-interview.mp4">Download it here</a>.
-</video>
+<div style="max-width:360px;margin:auto;position:relative;padding-bottom:177.78%;height:0;">
+  <iframe src="https://www.youtube.com/embed/FsGb73-GTIQ"
+    style="position:absolute;top:0;left:0;width:100%;height:100%;"
+    frameborder="0" allowfullscreen></iframe>
+</div>
+
+[▶ Watch on YouTube](https://youtube.com/shorts/FsGb73-GTIQ)
 
 ## Hobbies
 
